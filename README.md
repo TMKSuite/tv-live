@@ -4,10 +4,21 @@
 
 Direct WebSocket connection to `data.tradingview.com`, the same protocol used by the tradingview.com website in your browser. No Node.js. No CDP. No Electron app running 24/7.
 
+## Install
+
+```bash
+# From PyPI (recommended)
+pip install tv-live
+
+# Or from GitHub
+git clone https://github.com/TMKSuite/tv-live.git
+cd tv-live
+pip install .
+```
+
 ## Quick Start
 
 ```bash
-pip install tv-live
 
 # Live stream EURUSD M5 with EMA20 and ATR14
 tv-live stream FX:EURUSD 5m --indicators ema20,atr14
